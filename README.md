@@ -1,2 +1,2 @@
 # git-prog4
-Cloning a repository
+hi my name is sangeetha i am excited to learn git
